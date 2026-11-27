@@ -1,6 +1,6 @@
 # syndicatetycoon.com
 
-Coming-soon page for Syndicate Tycoon, served by GitHub Pages from the root of `main`. Static HTML and CSS, no build step and no data collection.
+Early-access homepage for Syndicate Tycoon, served by GitHub Pages from the root of `main`. Static HTML, CSS and JavaScript, with English/Estonian language selection, gameplay screenshots, donor information and FAQ. Play links point to https://play.syndicatetycoon.com/. No build step. The language preference is saved locally on the visitor device.
 
 Preview locally with `node scripts/serve.mjs` (http://127.0.0.1:4173) and check with `node --test tests/*.test.mjs`. Node.js 20+.
 
