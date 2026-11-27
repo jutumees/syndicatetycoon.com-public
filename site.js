@@ -3,7 +3,7 @@
     skip: 'Liigu sisu juurde', navigation: 'Peamenüü', legal: 'Projekt ja juriidiline teave',
     intro: 'Tutvustus', screens: 'Ekraanipildid', donors: 'Toetajad', faq: 'KKK', language: 'Keel', play: 'Mängi kohe',
     status: 'Nüüd varajases ligipääsus', headline: 'Alusta nullist.', headline2: 'Saa ropult rikkaks.',
-    lead: 'Logu arvuti keldris. Raha sittagi. Kahtlane moraal. Ehita IT-impeerium, rabele, palka, rüüsta ja keera konkurendid perse.',
+    lead: 'Logu arvuti keldris. Raha sittagi. Kahtlane moraal. Ehita IT-impeerium, rabele, palka, rüüsta ja domineeri konkurentide üle.',
     discover: 'Millesse ma end mässin?', browser: 'Brauserimäng · Allalaadimist pole vaja · 18+', scroll: 'Äri jätkub allpool ↓',
     introKicker: '01 / Tutvustus', introTitle: 'Keldrist juhatusse.',
     introCopy: 'Tee klienditöid, too tooted turule ja kasvata oma pisikesest firmast impeerium. Siis otsusta, kui räpaselt mängida tahad.',
