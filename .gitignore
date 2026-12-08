@@ -1,0 +1,8 @@
+/logs/
+/local/
+/.claude/
+/node_modules/
+*.log
+*.psd
+.env
+.env.*
