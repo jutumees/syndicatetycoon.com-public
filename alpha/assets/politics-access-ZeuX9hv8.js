@@ -1,0 +1,1 @@
+var e=(e,t)=>t&&e>=20;export{e as t};
