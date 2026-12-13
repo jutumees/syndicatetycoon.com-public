@@ -9,7 +9,8 @@
 // update.ts registers sw.js?v=<build id>, so every build installs afresh, precaches its chunks and prunes
 // the previous build's. The previous working version stays cached until a new one has fully loaded, so an
 // update can never leave the player without a game that opens (TECH_STACK_AND_OFFLINE.md).
-const CACHE = 'syndicate-tycoon-v5';
+// v6 (13 Dec): drops caches where an old server stored the app page under a missing build file's name.
+const CACHE = 'syndicate-tycoon-v6';
 const ART = 'syndicate-tycoon-art';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'logo-stacked.webp', 'icon-192.png', 'icon-512.png', 'favicon-32.png'];
 
@@ -76,7 +77,8 @@ self.addEventListener('fetch', (event) => {
   // The game server's answers are live state: never serve them from a cache.
   if (request.method !== 'GET' || url.origin !== self.location.origin || url.pathname.includes('/api/') || url.pathname.endsWith('/version.json')) return;
   if (url.pathname.includes('/assets/')) {
-    event.respondWith(caches.match(request, { ignoreVary: true }).then((hit) => hit ?? fetch(request).then((r) => put(CACHE, request, r))));
+    // A build file must never be stored as a web page (a host that answers a missing file with the app page).
+    event.respondWith(caches.match(request, { ignoreVary: true }).then((hit) => hit ?? fetch(request).then((r) => (r.headers.get('content-type') ?? '').includes('text/html') ? r : put(CACHE, request, r))));
     return;
   }
   if (url.pathname.includes('/art/')) {
